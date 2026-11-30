@@ -33,6 +33,6 @@ The explicit list of prime factors has product P (`norm_num`), each entry is pri
 
 ## Credits
 
-Turaq Rayn-McLean. Counterexamples found by his mirror-half palindrome search. Lean proof written with Claude (Anthropic) under his direction.
+Turaq Rayn-McLean. Search and Lean proof written with Claude (Anthropic) under his direction.
 
 Licence: MIT (`LICENSE`).

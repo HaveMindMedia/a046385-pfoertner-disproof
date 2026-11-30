@@ -27,8 +27,8 @@ sources:
     relationship: "other"
     note: >-
       The palindromes 2703804314134083072 (n = 14) and 4648913231323198464 (n = 18), first presented
-      in this formalization. Found by a palindrome search that builds every palindrome of up to 20
-      digits by mirroring its half (the author's digit-mirror method), then factors each one. The
+      in this formalization to the author's knowledge. Found by a palindrome search that builds every palindrome of up to 20
+      digits by mirroring its half, then factors each one; the search and the Lean proof were written with Claude under the author's direction. The
       search finds them as the smallest such palindromes for n = 14 and n = 18; that minimality is
       a computer search result and is not part of the Lean statements.
     author_endorsement: "participated"
@@ -72,7 +72,7 @@ status:
 automation:
   methods:
     - method: "manual"
-      tool_setup: "The author chose the problem, built the mirror-half palindrome search and directed the work."
+      tool_setup: "The author chose the problem and directed the work, including the mirror-half palindrome search."
     - method: "agent"
       models: ["Claude (Anthropic)"]
       framework: "Claude Code"
@@ -98,8 +98,8 @@ review:
   reviewers: []
   notes: >-
     Machine-checked with leanprover/comparator (statement equality, permitted axioms, Lean kernel and
-    nanoda replay). No independent human review before submission. Whether these palindromes appear
-    elsewhere has not been established by a literature search.
+    nanoda replay). No independent human review before submission. Checked before submission (Nov 30 2026): neither number returns a result in an OEIS search, the A046385
+    entry still states the conjecture, and neither sequence appears in the Palomar registry. No wider literature search.
 
 alignment:
   statements:
