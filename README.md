@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives at [HaveMindMedia/oeis-mirror-clocks/a046385-pfoertner-disproof](https://github.com/HaveMindMedia/oeis-mirror-clocks/tree/main/a046385-pfoertner-disproof), with its full history. This copy is archived and read-only.
+
 # A counterexample to Pfoertner's conjecture on OEIS A046385
 
 [OEIS A046385](https://oeis.org/A046385): smallest palindrome with exactly n palindromic prime factors (counted with multiplicity), and no other prime factors.
